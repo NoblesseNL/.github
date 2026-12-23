@@ -3,6 +3,12 @@
 > *"Alone we can do so little; together we can do so much."* — Rumi
 > 
 
+## Wat onze naam betekent
+
+Noblesse oblige betekende vroeger: wie van adel is, heeft plichten. Voor ons begint verantwoordelijkheid niet bij wie je bent, maar bij wat je voor een ander kunt betekenen. Wie kennis heeft en kan helpen, heeft daardoor een plicht om te handelen. Karl Popper zei het zo: *"it is the potential access to knowledge which creates the obligation"* (*The Myth of the Framework*, 1994). Daarom werken we onder de slogan:
+
+**The ability to help. The responsibility to act.**
+
 ## Over ons
 
 Noblesse Oblige is een consultancy bureau gespecialiseerd in **strategie & management**, **architectuur & ontwerp** en **data-analytics en kennismanagement**. 
